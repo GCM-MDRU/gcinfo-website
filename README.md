@@ -13,7 +13,6 @@ Static website designed for free hosting with GitHub Pages or Cloudflare Pages.
 ## Important links configured
 - My Account / Online Payment: https://myaccount.gcinfo.in
 - New Connection: https://myaccount.gcinfo.in/book-connection
-- LCO Portal: https://sms.vdigital.co.in/login
 - WhatsApp: +91 83746 16795
 - Email: gcinfo009@gmail.com
 
